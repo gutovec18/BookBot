@@ -2,7 +2,7 @@
 
 BookBot is a command-line tool that reads a book from a text file and prints a short report: how many words it has and how often each letter appears.
 
-It's my first Python project, built as part of the [Boot.dev](https://www.boot.dev) backend path.
+It's my first project on the Boot.dev backend path. Whitin this project i practiced and mastered data analysis, string and text manipulation and system arguments.
 
 ## Usage
 
